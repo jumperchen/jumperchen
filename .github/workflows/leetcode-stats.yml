@@ -1,0 +1,35 @@
+name: LeetCode stats
+on:
+  # Runs daily at 02:30 (Asia/Taipei), 30 min after the language metrics job
+  schedule: [{cron: "30 18 * * *"}]
+  workflow_dispatch:
+
+concurrency:
+  group: leetcode-stats
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  leetcode:
+    runs-on: ubuntu-latest
+    env:
+      # Kept in a repository secret so the account name never appears in the repo;
+      # Actions also masks it as *** in the run logs.
+      LEETCODE_USER: ${{ secrets.LEETCODE_USER }}
+      SVG: assets/leetcode-total-info-circle.svg
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Render LeetCode card
+        run: python3 scripts/leetcode_svg.py "$LEETCODE_USER" "$SVG"
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$SVG"
+          git diff --cached --quiet || { git commit -m "Update LeetCode stats - [Skip GitHub Action]"; git pull --rebase; git push; }
