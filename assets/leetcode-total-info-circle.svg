@@ -25,12 +25,12 @@
 </g>
 <g fill="none" stroke-width="20" class="line">
 		<line x1="180" y1="120" x2="306.5" y2="120" stroke="#7BC8A4" />
-		<line x1="180" y1="190" x2="212.3" y2="190" stroke="#FFC65D" />
+		<line x1="180" y1="190" x2="212.5" y2="190" stroke="#FFC65D" />
 		<line x1="180" y1="260" x2="191.5" y2="260" stroke="#F16745" />
 </g>
 <g fill="none" stroke-width="20" stroke-linecap="round" class="path">
 	<path d="M 20 25 A 125 125 0 0 1 124.8 218.2" stroke="#7BC8A4"/>
-	<path d="M 20 45 A 105 105 0 0 1 74.8 60.4" stroke="#FFC65D"/>
+	<path d="M 20 45 A 105 105 0 0 1 75.1 60.6" stroke="#FFC65D"/>
 	<path d="M 20 65 A 85 85 0 0 1 36.4 66.6" stroke="#F16745"/>
 </g>
 <g class="name">
@@ -38,14 +38,14 @@
 		<text x="240" y="100"><tspan fill="#404040">335</tspan><tspan fill="#ABABA1">/980</tspan></text>
 		<text x="430" y="100" fill="#989894">Beats 99.4%</text>
 		<text x="180" y="170" fill="#FFC65D">Medium</text>
-		<text x="270" y="170"><tspan fill="#404040">189</tspan><tspan fill="#ABABA1">/2162</tspan></text>
+		<text x="270" y="170"><tspan fill="#404040">190</tspan><tspan fill="#ABABA1">/2162</tspan></text>
 		<text x="430" y="170" fill="#989894">Beats 93.2%</text>
 		<text x="180" y="240" fill="#F16745">Hard</text>
 		<text x="240" y="240"><tspan fill="#404040">31</tspan><tspan fill="#ABABA1">/1001</tspan></text>
 		<text x="430" y="240" fill="#989894">Beats 85.0%</text>
 </g>
 <g text-anchor="middle">
-	<text x="20" y="165" fill="#404040" class="totalSum">555</text>
+	<text x="20" y="165" fill="#404040" class="totalSum">556</text>
 	<text x="20" y="200" fill="#8A8883" class="totalSumLabel">Solved</text>
 </g>
 <g class="label">
